@@ -1,0 +1,17 @@
+cff-version: 1.2.0
+message: "Cite this private artifact for the reproducibility package. Attribution here records its research direction and stewardship. See CONTRIBUTIONS.md for the mathematical and AI-assisted derivation and implementation history. A citation for the separate mathematical manuscript is pending."
+title: "Four-Variable Book Conjecture Lean Reproducibility Package"
+type: software
+authors:
+  - family-names: Donley
+    given-names: Sawyer
+    affiliation: University of Dayton
+    orcid: https://orcid.org/0009-0006-1034-4773
+    alias: Research director and artifact steward
+version: "1.6.1"
+repository-code: https://github.com/sawyerdonley/book-conjecture-lean
+keywords:
+  - Lean 4
+  - polymatroids
+  - information inequalities
+  - formal verification

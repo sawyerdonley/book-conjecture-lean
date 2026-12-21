@@ -1,0 +1,4 @@
+28 Shannon + 6 Ingleton rows match reconstructed formulas; all 35 primitive rays feasible and extreme (active rank 14).
+24 relabelings, inverse maps, row actions, and ray actions checked.
+76 reachable faces, 859 active peeling branches, 969 edge certificates + 24 zero-face certificates, 15 zero-basis identities, 35 book branches.
+cone_audit_exit=0

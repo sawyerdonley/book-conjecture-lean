@@ -1,0 +1,5 @@
+.lake/
+__pycache__/
+*.log
+regen/
+.DS_Store

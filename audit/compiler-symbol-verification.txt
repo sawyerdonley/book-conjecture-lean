@@ -1,0 +1,2 @@
+111 distinct unsafe compiler entries found in generated C:
+107 specializations, 4 lifted lambdas
