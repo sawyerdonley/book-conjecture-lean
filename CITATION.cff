@@ -1,17 +1,42 @@
+# Citation metadata for the reproducibility archive.
 cff-version: 1.2.0
-message: "Cite this private artifact for the reproducibility package. Attribution here records its research direction and stewardship. See CONTRIBUTIONS.md for the mathematical and AI-assisted derivation and implementation history. A citation for the separate mathematical manuscript is pending."
-title: "Four-Variable Book Conjecture Lean Reproducibility Package"
+message: "If you use this archive, please cite the accompanying paper and this archive."
 type: software
+title: "Lean 4 proof and reproducibility archive for Csirmaz's four-variable Book Conjecture (Conjecture 9)"
+version: "1.7.0"
+license: Apache-2.0
+doi: "10.5281/zenodo.25471780"
 authors:
   - family-names: Donley
     given-names: Sawyer
-    affiliation: University of Dayton
-    orcid: https://orcid.org/0009-0006-1034-4773
-    alias: Research director and artifact steward
-version: "1.6.1"
-repository-code: https://github.com/sawyerdonley/book-conjecture-lean
+    affiliation: "University of Dayton"
+    orcid: "https://orcid.org/0009-0006-1034-4773"
 keywords:
-  - Lean 4
-  - polymatroids
+  - polymatroid
+  - book extension
   - information inequalities
+  - Ingleton inequality
+  - Lean 4
   - formal verification
+references:
+  - type: article
+    title: "Book inequalities"
+    authors:
+      - family-names: Csirmaz
+        given-names: Laszlo
+    journal: "IEEE Transactions on Information Theory"
+    volume: 60
+    issue: 11
+    start: 6811
+    end: 6818
+    year: 2014
+    doi: "10.1109/TIT.2014.2352273"
+  - type: report
+    title: "AI-Assisted Investigation and Formal Verification of Csirmaz's Four-Variable Book Conjecture: Research Provenance and Reproducibility Record"
+    authors:
+      - family-names: Donley
+        given-names: Sawyer
+    publisher:
+      name: Zenodo
+    year: 2026
+    doi: "10.5281/zenodo.25470092"

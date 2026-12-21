@@ -1,0 +1,12 @@
+Lean 4 proof and reproducibility archive for Csirmaz's four-variable Book Conjecture, v1.7.0
+Copyright 2026 Sawyer Donley
+
+Code (lean/, tools/, supplement/*.py, verification/*.py, verification/*.lean) is licensed
+under the Apache License, Version 2.0 (see LICENSE). Supporting documentation, logs,
+certificates and data are licensed under CC BY 4.0 (see LICENSE-docs). The paper in paper/
+is included with the depositor’s permission and is not covered by either licence above.
+The separate arXiv submission is prepared under the arXiv non-exclusive distribution licence.
+
+The code was produced with substantial assistance from AI systems (see CONTRIBUTIONS.md).
+Mathlib and the other Lake dependencies are fetched by Lake and are not redistributed here;
+they carry their own licences.
