@@ -4,7 +4,7 @@ This repository reproduces the Lean source of the Zenodo v1.7.0 release. It prov
 
 - [Published reproducibility archive, v1.7.0](https://doi.org/10.5281/zenodo.25471780) contains the manuscript, Lean source, build logs and certificates.
 - [Published investigation and provenance report](https://doi.org/10.5281/zenodo.25470092) documents the research chronology.
-- [Contributions and AI-use disclosure](CONTRIBUTIONS.md) records Sawyer Donley's research direction, the roles of Gemini, ChatGPT, Codex and Claude Opus 5.5, and the self-reported nature of the author's review. Independent human expert review and scholarly priority remain open.
+- [Contributions and AI-use disclosure](CONTRIBUTIONS.md) records Sawyer Donley's research direction and coordination and the roles of Gemini, ChatGPT, Codex and Claude Opus 5.5. Independent human expert review and scholarly priority remain open.
 
 ## Build
 

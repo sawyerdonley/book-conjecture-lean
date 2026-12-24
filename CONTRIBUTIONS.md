@@ -15,7 +15,7 @@ Documented contributions:
 - specified the requirements for verification, reproducibility, provenance and preservation;
 - published the provenance record on Zenodo.
 
-The preserved records attribute the mathematical derivations, the Lean proof and the draft text to the AI systems listed below. They do not show the research lead deriving these. The research lead reports having personally reviewed the manuscript and the formal statement; this review is self-reported, and no separate record of it exists. No independent expert has verified the mathematics.
+The preserved records attribute the mathematical derivations, the Lean proof and the draft text to the AI systems listed below. They do not show the research lead deriving these. The correspondence between the formal theorem and the published conjecture was audited through AI-assisted statement-equivalence checks. No independent expert has verified the mathematics.
 
 ## AI systems
 
@@ -39,7 +39,7 @@ AI systems are not authors. The prior results the work depends on are credited t
 |---|---|---|
 | Lean kernel check of both directions and the definition bridges | Lean 4.19.0 | Done. Clean builds on 21 Dec 2026 (v1.5.0, v1.6.1 audit, this version). |
 | Axiom and kernel-dependency audits | Lean scripts written by Claude and by Codex | Done; only the three standard axioms appear. |
-| Statement equivalence with Csirmaz's arXiv v3 | Codex (AI) | AI-assisted statement-equivalence audit complete. The research lead self-reports reviewing the formal statement. |
-| Analytic proof, Sections 2–8 | Codex, Claude (AI) | AI-assisted analysis and checking. The research lead self-reports reviewing the manuscript. |
+| Statement equivalence with Csirmaz's arXiv v3 | Codex (AI) | AI-assisted statement-equivalence audit complete. |
+| Analytic proof, Sections 2–8 | Codex, Claude (AI) | AI-assisted analysis and checking. |
 | Independent expert review | — | **Not done.** |
 | Peer review | — | **Not done.** |
